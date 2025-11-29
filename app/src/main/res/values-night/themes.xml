@@ -1,0 +1,18 @@
+<resources>
+
+    <!-- Base Theme -->
+    <style name="Theme.Assig_1" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Fix default material purple -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorSecondaryVariant">@color/primaryDark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- App background -->
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+
+</resources>

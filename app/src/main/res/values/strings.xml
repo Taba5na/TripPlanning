@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Assig_1</string>
+    <string name="label_trip">Trip:</string>
+    <string name="label_dates">Dates:</string>
+    <string name="label_persons">Persons:</string>
+    <string name="label_extras">Extras:</string>
+
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <style name="MyPinkDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/pink_main</item>
+        <item name="colorSecondary">@color/pink_dark</item>
+        <item name="buttonBarPositiveButtonStyle">@style/DialogPositiveButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/DialogNegativeButton</item>
+    </style>
+
+    <style name="DialogPositiveButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/pink_dark</item>
+    </style>
+
+    <style name="DialogNegativeButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/pink_main</item>
+    </style>
+
+
+</resources>

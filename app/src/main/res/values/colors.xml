@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main App Colors -->
+    <color name="primary">@color/white</color>       <!-- الأزرق الأساسي -->
+    <color name="primaryDark">#2E6CE6</color>   <!-- أغمق -->
+    <color name="onPrimary">#FFFFFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Background -->
+    <color name="background">#F4F6FA</color>
+
+    <!-- Status Colors -->
+    <color name="danger">#D32F2F</color>
+    <color name="success">#4CAF50</color>
+    <color name="pink_main">#F2A6D8</color>
+    <color name="pink_dark">#D94F8F</color>
+
+
+</resources>
